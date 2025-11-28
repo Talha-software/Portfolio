@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="icon" type="image/png" href="Untitles.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Portfolio</a>
+            <button class="navbar-toggler" type="button" id="navbarToggler">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-3">Hi, I'm <span class="text-gradient">Muhammad Talha</span></h1>
+                    <h3 class="mb-4"><span id="typingText"></span><span class="typing-cursor">|</span></h3>
+                    <p class="lead mb-4">I create beautiful and functional web experiences</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary btn-lg">Get In Touch</a>
+                        <a href="#projects" class="btn btn-outline-primary btn-lg">View Work</a>
+                        <button id="themeToggle" class="btn btn-outline-primary btn-lg">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <div class="profile-image-wrapper">
+                        <img src="Images/Header_image.png" alt="Profile" class="profile-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">About Me</h2>
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <img src="Images/About_image.jpeg" alt="About" class="img-fluid rounded shadow">
+                </div>
+                <div class="col-lg-7">
+                    <h3 class="mb-4">Hello! I'm a passionate developer</h3>
+                    <p class="mb-3">I specialize in building exceptional digital experiences. Currently, I'm focused on creating responsive web applications with modern technologies.</p>
+                    <p class="mb-4">With a strong foundation in both front-end and back-end development, I enjoy turning complex problems into simple, beautiful, and intuitive solutions.</p>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="info-box">
+                                <i class="fas fa-envelope me-2"></i>
+                                <span>talha.sajjad.software@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="info-box">
+                                <i class="fas fa-phone me-2"></i>
+                                <span>+92 340 1429477</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section-padding bg-light-section">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Skills</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <h4>Frontend Development</h4>
+                        <p>HTML5, CSS3, JavaScript, React, Bootstrap, Tailwind CSS</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h4>Backend Development</h4>
+                        <p>Node.js, Python, Django, REST APIs, PHP , Laravel , Slim</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h4>Database & Tools</h4>
+                        <p>MongoDB, MySQL, Git, Github , Docker, AWS</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Projects</h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="Images/theme_park.png" alt="Park Ticket Management System">
+                            <div class="project-overlay">
+                                <a href="https://github.com/Talha-software/Park-ticket-management-system.git" target="_blank" class="btn btn-light btn-sm"><i class="fab fa-github"></i> Code</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h4>Park Ticket Management System</h4>
+                            <p>A comprehensive ticket management system for parks with booking, payment processing, and visitor tracking features.</p>
+                            <div class="project-tags">
+                                <span class="badge">PHP</span>
+                                <span class="badge">MySQL</span>
+                                <span class="badge">Bootstrap</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="Images/Kaprekar.jpg" alt="Kaprekar's Routine">
+                            <div class="project-overlay">
+                                <a href="https://github.com/Talha-software/Kaprekar-s-Routine.git" target="_blank" class="btn btn-light btn-sm"><i class="fab fa-github"></i> Code</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h4>Kaprekar's Routine</h4>
+                            <p>An implementation of Kaprekar's constant algorithm, demonstrating mathematical computation and number theory concepts.</p>
+                            <div class="project-tags">
+                                <span class="badge">Python</span>
+                                <span class="badge">Algorithm</span>
+                                <span class="badge">Math</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="Images/time_table.png" alt="Time Table Generator">
+                            <div class="project-overlay">
+                                <a href="https://github.com/Talha-software/time-table-generator.git" target="_blank" class="btn btn-light btn-sm"><i class="fab fa-github"></i> Code</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h4>Time Table Generator</h4>
+                            <p>An automated timetable generation system for educational institutions with conflict resolution and optimization algorithms.</p>
+                            <div class="project-tags">
+                                <span class="badge">JavaScript</span>
+                                <span class="badge">Algorithm</span>
+                                <span class="badge">HTML/CSS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding bg-light-section">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Get In Touch</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="contact-form-wrapper">
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="Your Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" class="form-control" placeholder="Your Email" required>
+                                </div>
+                                <div class="col-12">
+                                    <input type="text" class="form-control" placeholder="Subject" required>
+                                </div>
+                                <div class="col-12">
+                                    <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                                </div>
+                                <div class="col-12 text-center">
+                                    <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p>&copy; 2024 Portfolio. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="https://github.com/Talha-software" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/talha-sajjad-4a0aa3312/" target="_blank" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
